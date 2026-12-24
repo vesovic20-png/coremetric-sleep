@@ -1,0 +1,55 @@
+/*
+  presell-1 — CoreMetric "8 Reasons" advertorial presell.
+  Page-scoped: loaded ONLY by presell-1.html (frontmatter styles), so it never
+  affects the other campaign pages (which use Plus Jakarta Sans + their own tokens.css).
+
+  Provides: the advertorial fonts (base-presell.html only loads Plus Jakarta Sans),
+  the CoreMetric advertorial color tokens, and the font-* utilities used in the markup.
+*/
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Open+Sans:wght@400;600;700&family=Roboto:wght@400;500;700&family=Inter:wght@400;600;700&display=swap');
+
+:root {
+  /* CoreMetric advertorial palette (from Figma: CoreMetric Copy) */
+  --brand-primary: #3d6a8c;        /* purple — headings, ribbons, comparison column */
+  --brand-purple-dark: #1d3448;    /* nav bar background */
+  --surface-tint: #dce8f1;         /* light purple — CTA banners */
+  --surface-alt: #f8f7f7;          /* light grey — comparison "pills" column */
+
+  --cta-yellow: #ffdc32;           /* Check Availability buttons */
+  --cta-yellow-border: #d4b000;
+  --highlight-yellow: #f8ff32;     /* headline marker highlight */
+  --promo-bg: #fff8e2;             /* pale yellow promo strip */
+  --promo-accent: #ffe38a;         /* promo "!" band */
+  --promo-text: #58523e;           /* promo strip text */
+
+  --danger-red: #f3330d;           /* "Save 50% OFF" emphasis */
+  --footer-bg: #3a3a3a;
+
+  --text-primary: #000000;
+  --text-body: #202020;
+  --text-muted: #777777;
+  --text-muted-2: #808080;
+  --text-muted-3: #9a9a9a;
+  --text-dark-grey: #454545;
+  --border-default: #bdbdbd;
+  --border-soft: #e5e5e5;
+}
+
+/* CTAs are <a> links — force the pointer cursor even if the campaign SDK injects a runtime style reset */
+a[data-forward-params],
+a[data-forward-params] * { cursor: pointer !important; }
+
+/* Font utilities (base-presell.html's Tailwind config only defines font-sans = Plus Jakarta) */
+.font-source { font-family: 'Source Sans Pro', system-ui, sans-serif; }
+.font-open   { font-family: 'Open Sans', sans-serif; }
+.font-roboto { font-family: 'Roboto', sans-serif; }
+.font-inter  { font-family: 'Inter', sans-serif; }                 /* comparison-table headers (Figma: Inter) */
+.font-arial  { font-family: Arial, Helvetica, sans-serif; }        /* comparison-table warning notes (Figma: Arial) */
+
+/* Mobile sticky CTA — subtle attention pulse */
+@keyframes cta-pulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.04); }
+}
+.cta-pulse { animation: cta-pulse 1.5s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .cta-pulse { animation: none; } }

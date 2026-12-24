@@ -1,0 +1,784 @@
+/* ===========================
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes wave {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes smooth {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* PageBlock Animation Keyframes */
+@keyframes pageblock-pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes pageblock-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-10px);
+  }
+  40% {
+    transform: translateX(10px);
+  }
+  60% {
+    transform: translateX(-10px);
+  }
+  80% {
+    transform: translateX(10px);
+  }
+}
+
+@keyframes pageblock-wiggle {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  25% {
+    transform: rotate(-10deg);
+  }
+  75% {
+    transform: rotate(10deg);
+  }
+}
+
+@keyframes pageblock-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pageblock-flash {
+  0%,
+  50%,
+  100% {
+    opacity: 1;
+  }
+  25%,
+  75% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes pageblock-tada {
+  0% {
+    transform: scale(1) rotate(0);
+  }
+  10%,
+  20% {
+    transform: scale(0.9) rotate(-3deg);
+  }
+  30%,
+  50%,
+  70%,
+  90% {
+    transform: scale(1.1) rotate(3deg);
+  }
+  40%,
+  60%,
+  80% {
+    transform: scale(1.1) rotate(-3deg);
+  }
+  100% {
+    transform: scale(1) rotate(0);
+  }
+}
+
+@keyframes pageblock-heartbeat {
+  0% {
+    transform: scale(1);
+  }
+  14% {
+    transform: scale(1.3);
+  }
+  28% {
+    transform: scale(1);
+  }
+  42% {
+    transform: scale(1.3);
+  }
+  70% {
+    transform: scale(1);
+  }
+}
+
+@keyframes pageblock-swing {
+  20% {
+    transform: rotate(15deg);
+  }
+  40% {
+    transform: rotate(-10deg);
+  }
+  60% {
+    transform: rotate(5deg);
+  }
+  80% {
+    transform: rotate(-5deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes pageblock-rubber {
+  0% {
+    transform: scale(1);
+  }
+  30% {
+    transform: scaleX(1.25) scaleY(0.75);
+  }
+  40% {
+    transform: scaleX(0.75) scaleY(1.25);
+  }
+  60% {
+    transform: scaleX(1.15) scaleY(0.85);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes pageblock-rotate {
+  0% {
+    transform: rotate(0);
+  }
+  50% {
+    transform: rotate(180deg);
+  }
+  100% {
+    transform: rotate(180deg);
+  }
+}
+
+@keyframes pageblock-rotate-360 {
+  from {
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pageblock-pulsate {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0;
+  }
+}
+
+/* Button pulse animation - expands and contracts */
+@keyframes button-pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* ===========================
+
+/* Base button processing state */
+
+/* Processing state content */
+
+
+/* Buttons need relative positioning */
+[data-action='submit'] {
+  position: relative;
+}
+
+/* Universal spinner wrapper */
+[next-slot='spinner'] {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px;
+  height: 20px;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 2;
+  transition: opacity 0.2s ease;
+}
+
+/* Universal spinner */
+
+/* Spinner color variants */
+
+
+/* ===========================
+3. FORM ELEMENTS & INPUTS
+  =========================== */
+
+/* Remove native select styling */
+select {
+  -moz-appearance: none;
+  -webkit-appearance: none;
+  appearance: none;
+  background: none;
+  background-repeat: no-repeat;
+  padding-right: 1em;
+  border: 1px solid #ccc;
+}
+
+
+/* Input placeholder styling */
+
+
+/* Webkit autofill styling */
+
+/* ===========================
+
+
+
+
+
+
+/* ===========================
+
+@media screen and (max-width: 991px) {
+  .hide,
+  .hide-tablet {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .hide-mobile-landscape {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 479px) {
+  .hide-mobile {
+    display: none !important;
+  }
+}
+
+/* ===========================
+
+
+
+/* ===========================
+7. ANIMATION SYSTEM
+  =========================== */
+
+/* Animation Attributes */
+[pb-animate='pulse'] {
+  animation: pageblock-pulse 1s ease infinite;
+}
+
+[pb-animate='shake'] {
+  animation: pageblock-shake 0.8s ease-in-out;
+}
+
+[pb-animate='wiggle'] {
+  animation: pageblock-wiggle 0.8s ease-in-out;
+}
+
+[pb-animate='bounce'] {
+  animation: pageblock-bounce 1s ease infinite;
+}
+
+[pb-animate='flash'] {
+  animation: pageblock-flash 1s ease infinite;
+}
+
+[pb-animate='tada'] {
+  animation: pageblock-tada 1s ease;
+}
+
+[pb-animate='heartbeat'] {
+  animation: pageblock-heartbeat 1.5s ease infinite;
+}
+
+[pb-animate='swing'] {
+  transform-origin: top center;
+  animation: pageblock-swing 1s ease;
+}
+
+[pb-animate='rubber'] {
+  animation: pageblock-rubber 0.8s ease;
+}
+
+[pb-animate='rotate'] {
+  animation: pageblock-rotate 2.5s ease-in-out infinite forwards;
+}
+
+[pb-animate='rotate-360'] {
+  animation: pageblock-rotate-360 2s linear infinite;
+}
+
+[pb-animate='pulsate'] {
+  animation: pageblock-pulsate 1s ease-out infinite;
+}
+
+/* Animation Modifiers */
+[pb-animate-count='once'] {
+  animation-iteration-count: 1;
+}
+
+[pb-animate-count='infinite'] {
+  animation-iteration-count: infinite;
+}
+
+[pb-animate-speed='fast'] {
+  animation-duration: 0.5s;
+}
+
+[pb-animate-speed='slow'] {
+  animation-duration: 2s;
+}
+
+[pb-animate-state='pause'] {
+  animation-play-state: paused;
+}
+
+[pb-animate-pause='2s'] {
+  animation-duration: 3s !important;
+  animation-timing-function: cubic-bezier(0.8, 0, 0.2, 1) !important;
+  animation-fill-mode: both;
+}
+
+/* ===========================
+
+
+
+/* Selected state styles */
+
+
+
+
+
+
+/* ===========================
+
+
+
+
+/* Checkmark visibility */
+
+
+
+
+/* Cart scroll hint */
+
+
+/* ===========================
+
+
+/* Skeleton shapes */
+
+
+/* Height modifiers */
+
+/* Avatar shapes */
+
+
+/* Box shapes */
+
+
+/* Button shapes */
+
+
+/* Skeleton utilities */
+
+
+/* Skeleton variants */
+
+
+
+
+
+/* Skeleton state management */
+[data-next-skeleton] {
+  transition: opacity 0.3s ease-out;
+}
+
+
+/* ===========================
+
+.diagonal-strike::after,
+.os--compare-diagonal::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  right: 0;
+  border-top: 1px solid currentColor;
+  transform: rotate(-10deg);
+  transform-origin: center;
+}
+
+/* Empty slot hiding */
+[os-slot]:empty {
+  display: none;
+}
+
+/* ===========================
+
+
+
+
+
+
+
+/* ===========================
+ORDER BUTTON PULSE ANIMATION
+  =========================== */
+
+.order-btn-pulse {
+  animation: button-pulse 2s ease-in-out infinite;
+  transform-origin: center;
+}
+
+/* OS Dropdown Component - Minimal Essential Styles */
+/* Component Container */
+/* Dropdown Menu - Hidden by default */
+[os-element='dropdown-menu'] {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 4px;
+  z-index: 1000;
+  /* Hide by default */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.2s ease;
+}
+/* Show state */
+/* Floating UI positioning - Remove legacy positioning */
+[os-element='dropdown-menu'] {
+  /* Remove fixed positioning - handled by Floating UI */
+  position: absolute;
+  /* Remove default positioning */
+  top: initial;
+  left: initial;
+  right: initial;
+  margin-top: 0;
+}
+/* Arrow styling */
+/* Arrow positioning based on placement */
+/* Active toggle state */
+.os-card__variant-dropdown-toggle.active {
+  border-color: #333;
+  box-shadow: 0 0 0 3px rgba(51, 51, 51, 0.1);
+}
+/* Icon rotation */
+.os-card__variant-dropdown-toggle.active .os-card__variant-dropdown-icon,
+.dropdown-toggle.active .dropdown-icon {
+  transform: rotate(180deg);
+}
+/* Essential item styles */
+/* Z-index management for open dropdowns */
+/* Mobile responsive */
+@media (max-width: 640px) {
+  os-dropdown-menu,
+  [os-element='dropdown-menu'] {
+    position: fixed;
+    left: 16px;
+    right: 16px;
+    width: auto;
+  }
+}
+/* Selection Animation Styles */
+/* Content wrapper for smooth transitions */
+/* Option display with GPU-accelerated animations */
+/* Animation states - Slide (default) */
+/* Reversed slide animation when dropdown is above */
+/* Fade animation */
+/* Scale animation */
+/* Slide-fade animation */
+/* Reversed slide-fade when dropdown is above */
+/* Ensure toggle has overflow hidden for animation */
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .os-dropdown__option {
+    transition-duration: 0.01ms !important;
+  }
+}
+/* Checkmark SVG styling */
+/* Active state */
+.progress-item.active .progress_circle {
+  background-color: #000;
+  border-color: #000;
+  color: white;
+}
+.progress-item.active .progress-tex {
+  color: #000;
+  font-weight: 600;
+}
+/* Completed state */
+/* Checkmark SVG styling - Fixed selectors */
+/* Active state */
+.progress-item.active .progress_circle {
+  background-color: #000 !important;
+  border-color: #000 !important;
+  color: white !important;
+}
+.progress-item.active .progress-tex {
+  color: #000 !important;
+  font-weight: 600 !important;
+}
+/* Completed state */
+/* Diagonal strike */
+.diagonal-strike::after,
+.os--compare-diagonal::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  right: 0;
+  border-top: 1px solid #f20404 !important;
+  transform: rotate(-10deg);
+  transform-origin: center;
+}
+/* OUT OF STOCK STYLES */
+/* For size dropdown - apply opacity to out-of-stock items */
+/* For color dropdown - apply opacity only to the inner content, not the X */
+/* Apply opacity to the content inside, not the whole item */
+/* X overlay with padding */
+os-dropdown[next-variant-option='color'] os-dropdown-item.next-oos::after {
+  content: '';
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  right: 0.5rem;
+  bottom: 0.5rem;
+  /* Or use width/height with calc */
+  /* width: calc(100% - 1rem);
+  height: calc(100% - 1rem); */
+  pointer-events: none;
+  z-index: 1;
+  opacity: 1;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cline x1='0' y1='0' x2='100' y2='100' stroke='%23666666' stroke-width='1'/%3E%3Cline x1='100' y1='0' x2='0' y2='100' stroke='%23666666' stroke-width='1'/%3E%3C/svg%3E");
+  background-size: 100% 100%;
+}
+
+:root {
+  /* Animation settings - smoother, premium feel */
+  --modal-animation-duration: 0.3s;
+  --modal-animation-easing: cubic-bezier(0.22, 1, 0.36, 1);
+  /* Premium smooth feel */
+  /* Overlay settings */
+  --modal-overlay-bg: rgba(0, 0, 0, 0.35);
+  --modal-overlay-blur: 5px;
+  /* Modal styling */
+  --modal-bg: #fff;
+  --modal-shadow: 0 10px 40px rgba(0, 0, 0, 0.12), 0 0 10px rgba(0, 0, 0, 0.08);
+  --modal-border-radius: 16px;
+  --modal-max-width: 500px;
+  --modal-side-panel-width: 400px;
+}
+
+/* Base overlay styles - refined backdrop */
+[data-pb-modal='overlay'] {
+  position: fixed;
+  inset: 0;
+  background-color: var(--modal-overlay-bg);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--modal-animation-duration)
+      var(--modal-animation-easing),
+    visibility var(--modal-animation-duration) var(--modal-animation-easing);
+  z-index: 999;
+  /* backdrop-filter: blur(var(--modal-overlay-blur)); */
+  /* -webkit-backdrop-filter: blur(var(--modal-overlay-blur)); */
+}
+
+
+/* Base modal styles - refined appearance */
+[data-pb-modal='sheet'] {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--modal-bg);
+  width: 90%;
+  max-width: var(--modal-max-width);
+  border-radius: var(--modal-border-radius);
+  opacity: 0;
+  visibility: hidden;
+  transition: transform var(--modal-animation-duration)
+      var(--modal-animation-easing),
+    opacity var(--modal-animation-duration) var(--modal-animation-easing),
+    visibility var(--modal-animation-duration) var(--modal-animation-easing);
+  z-index: 1000;
+  box-shadow: var(--modal-shadow);
+  will-change: transform, opacity;
+}
+
+
+/* Animation variations - more elegant and premium */
+/* Fade animation (default) */
+[data-animation='fade'] [data-pb-modal='sheet'] {
+  opacity: 0;
+  transform: translate(-50%, -50%);
+}
+
+
+/* Slide-up animation - silky smooth */
+[data-animation='slide-up'] [data-pb-modal='sheet'] {
+  opacity: 0;
+  transform: translate(-50%, 20px);
+}
+
+
+/* Slide-down animation - refined motion */
+[data-animation='slide-down'] [data-pb-modal='sheet'] {
+  opacity: 0;
+  transform: translate(-50%, -70%);
+}
+
+
+/* Zoom animation - subtle and elegant */
+[data-animation='zoom'] [data-pb-modal='sheet'] {
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.95);
+}
+
+
+/* Side-slide animations - refined distance */
+[data-animation='slide-right'] [data-pb-modal='sheet'] {
+  opacity: 0;
+  transform: translate(-60%, -50%);
+}
+
+
+[data-animation='slide-left'] [data-pb-modal='sheet'] {
+  opacity: 0;
+  transform: translate(-40%, -50%);
+}
+
+
+/* Full-width bottom sheet modal - smooth rise */
+[data-variant='bottom-sheet'] [data-pb-modal='sheet'] {
+  top: auto !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  border-radius: var(--modal-border-radius) var(--modal-border-radius) 0 0;
+  transform: translateY(100%);
+}
+
+
+/* Side panel variant - elegant slide */
+[data-variant='side-panel'] [data-pb-modal='sheet'] {
+  top: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  left: auto !important;
+  width: 90%;
+  max-width: var(--modal-side-panel-width);
+  height: 100% !important;
+  border-radius: 0 !important;
+  transform: translateX(100%);
+}
+
+
+/* Left side panel variant - smooth entry */
+[data-variant='left-panel'] [data-pb-modal='sheet'] {
+  top: 0 !important;
+  left: 0 !important;
+  right: auto !important;
+  bottom: 0 !important;
+  width: 90%;
+  max-width: var(--modal-side-panel-width);
+  height: 100% !important;
+  border-radius: 0 !important;
+  transform: translateX(-100%);
+}
+
+
+/* Media queries for responsive modals */
+@media (max-width: 767px) {
+  [data-pb-modal='sheet'] {
+    width: 95%;
+    max-width: none;
+  }
+
+  [data-variant='mobile-full'] [data-pb-modal='sheet'] {
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    border-radius: 0;
+  }
+}
+
+/* Focus styles for accessibility */
+[data-pb-modal='sheet'] :focus {
+  outline: 2px solid rgba(0, 120, 212, 0.5);
+  outline-offset: 2px;
+}
+
+
+/* Standard centered modal preview positioning */
+
+/* Bottom sheet positioning */
+
+/* Side panel positioning */
+
+/* Left panel positioning */
+
+.section.faq {
+  padding-bottom: 120px;
+}
